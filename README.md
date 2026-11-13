@@ -55,7 +55,7 @@ Xin chào! Tôi là **Tịnh Đỗ (Roshi)**, lập trình viên đến từ **L
 
 <!-- Real Dark Mode Tech Icons: 100% chuẩn xác, không có logo ảo PHP hay Bootstrap -->
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,c,cs,dart,ts,js,html,css,arduino,pytorch,fastapi,opencv,docker,linux,git&perline=8&theme=dark" alt="" />
+  <img src="https://skillicons.dev/icons?i=py,cs,ts,js,html,css,pytorch,fastapi,opencv,git&perline=8&theme=dark" alt="" />
 </div>
 
   <!-- Modern Animated Activity Wave Graph -->
