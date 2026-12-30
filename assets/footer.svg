@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" role="img" aria-label="ROSHI ? end of transmission">
+<rect width="1200" height="76" fill="#0a0d13"/>
+<path d="M40 15h340 M820 15h340" stroke="#323a4a" stroke-width="1"/><path d="M40 15h42 M1118 15h42" stroke="#6ccec3" stroke-width="2"/>
+<text x="600" y="39" font-family="Consolas,monospace" font-weight="bold" font-size="18" fill="#f1f0eb" text-anchor="middle">ROSHI / END OF TRANSMISSION</text>
+<text x="600" y="58" font-family="Consolas,monospace" font-size="11" fill="#9ea6b9" text-anchor="middle" letter-spacing="3">DESIGN. BUILD. SHIP.</text>
+</svg>
