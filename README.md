@@ -13,13 +13,13 @@
 ![Profile views](https://komarev.com/ghpvc/?username=ROSHINGUYEN&label=PROFILE%20VIEWS&color=7c3aed&style=flat-square)
 [![Followers](https://img.shields.io/github/followers/ROSHINGUYEN?style=flat-square&label=FOLLOWERS&color=5EEAD4)](https://github.com/ROSHINGUYEN?tab=followers)
 
-[About](#01--whoami) · [Stack](#02--tech-stack) · [Projects](#03--featured-projects) · [Activity](#04--github-activity) · [Contributions](#05--contributions)
+[Giới thiệu](#01--giới-thiệu) · [Công nghệ](#02--công-nghệ) · [Projects](#03--featured-projects) · [Activity](#04--github-activity) · [Contributions](#05--contributions)
 
 </div>
 
 ---
 
-## 01 / whoami
+## 01 / GIỚI THIỆU
 
 ```console
 roshi@workspace:~$ whoami
@@ -46,7 +46,7 @@ Mình là **Tịnh Đỗ (Roshi)**, lập trình viên đến từ Việt Nam. M
 
 > I build software, experiment with AI and enjoy turning ideas into working systems.
 
-## 02 / Tech Stack
+## 02 / CÔNG NGHỆ
 
 <div align="center">
 
