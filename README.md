@@ -23,11 +23,12 @@
 
 <table width="100%"><tr><td width="100%" align="center">
 
-<img src="assets/profile-focus.svg" width="100%" alt="Roshi developer workspace: AI and automation, game and modding, embedded and IoT" />
+<img src="https://raw.githubusercontent.com/ROSHINGUYEN/ROSHINGUYEN/adcae0484148215f6b1c62dd25fbbecf77336ebf/assets/profile-focus.svg" width="100%" alt="Roshi developer workspace: AI and automation, game and modding, embedded and IoT" />
 
 </td></tr></table>
 
 <table width="100%">
+<tr><td colspan="2" align="center"><img src="assets/tet-divider.svg" width="100%" alt="" /></td></tr>
 <tr>
 <td width="61%" valign="middle">
 
@@ -48,7 +49,7 @@ Mình tập trung vào AI, tự động hóa, game modding và hệ thống nhú
 
 <table width="100%"><tr><td width="100%" align="center">
 
-<img src="assets/tech-band.svg" width="100%" alt="Software languages and engineering tools" />
+<img src="https://raw.githubusercontent.com/ROSHINGUYEN/ROSHINGUYEN/adcae0484148215f6b1c62dd25fbbecf77336ebf/assets/tech-band.svg" width="100%" alt="Software languages and engineering tools" />
 
 </td></tr><tr><td align="center">
 
@@ -69,10 +70,11 @@ Mình tập trung vào AI, tự động hóa, game modding và hệ thống nhú
 ## 03 / Featured Projects
 
 <table width="100%">
+<tr><td colspan="2" align="center"><img src="assets/tet-divider.svg" width="100%" alt="" /></td></tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/ROSHINGUYEN/ESP32-ETS2-HUD"><img src="assets/hud-project.svg" width="100%" alt="ESP32-ETS2-HUD — public repository" /></a>
+<a href="https://github.com/ROSHINGUYEN/ESP32-ETS2-HUD"><img src="https://raw.githubusercontent.com/ROSHINGUYEN/ROSHINGUYEN/adcae0484148215f6b1c62dd25fbbecf77336ebf/assets/hud-project.svg" width="100%" alt="ESP32-ETS2-HUD — public repository" /></a>
 
 <a href="https://github.com/ROSHINGUYEN/ESP32-ETS2-HUD"><img src="https://raw.githubusercontent.com/ROSHINGUYEN/ESP32-ETS2-HUD/main/docs/images/mode3_cockpit_dashboard.png" width="100%" alt="ESP32 digital cockpit telemetry display" /></a>
 
@@ -85,7 +87,7 @@ Màn hình OLED trên ESP32-S3 hiển thị dữ liệu buồng lái ETS2/ATS th
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/ROSHINGUYEN/OSU"><img src="assets/osu-project.svg" width="100%" alt="Shiori osu! Player — public repository" /></a>
+<a href="https://github.com/ROSHINGUYEN/OSU"><img src="https://raw.githubusercontent.com/ROSHINGUYEN/ROSHINGUYEN/adcae0484148215f6b1c62dd25fbbecf77336ebf/assets/osu-project.svg" width="100%" alt="Shiori osu! Player — public repository" /></a>
 
 <a href="https://github.com/ROSHINGUYEN/OSU"><img src="https://raw.githubusercontent.com/ROSHINGUYEN/OSU/main/assets/demo.gif" width="100%" alt="Shiori osu! offline experiment demo" /></a>
 
@@ -103,6 +105,8 @@ Thử nghiệm Python trên Windows với beatmap, timing và log phiên chơi o
 ## 04 / GitHub Activity
 
 <table width="100%"><tr><td width="100%" align="center">
+
+<img src="assets/tet-divider.svg" width="100%" alt="" />
 
 <a href="https://github.com/ROSHINGUYEN"><img src="https://github-readme-stats-fast.vercel.app/api?username=ROSHINGUYEN&amp;show_icons=true&amp;include_all_commits=true&amp;show=prs_merged_percentage,reviews&amp;rank_icon=github&amp;theme=tokyonight&amp;custom_title=Roshi%27s%20GitHub%20Stats&amp;bg_color=401F25&amp;title_color=F1C979&amp;text_color=FFF0DD&amp;icon_color=F1C979&amp;ring_color=F1C979&amp;border_color=D0A15B&amp;card_width=440&amp;number_format=long" width="85%" alt="Roshi GitHub stats: public stars, commits, PRs, merge rate, reviews and issues" /></a>
 
