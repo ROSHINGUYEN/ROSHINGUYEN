@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="assets/roshi-terminal.gif" width="100%" alt="ROSHI — Tịnh Đỗ | AI, Code, Games & Embedded Systems" />
+<h1>ROSHI / TỊNH ĐỖ</h1>
+<p><b>DEVELOPER · AI SYSTEMS · GAME MODDING · EMBEDDED</b></p>
+
+<a href="https://github.com/ROSHINGUYEN"><img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b" width="700" alt="Cyberpunk night city — animated scene" /></a>
 
 [![GitHub](https://img.shields.io/badge/GitHub-ROSHINGUYEN-111827?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22)](https://github.com/ROSHINGUYEN)
 [![Discord](https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=161B22)](https://discord.com/users/1247878077585948692)
@@ -11,7 +14,7 @@
 ![Profile views](https://komarev.com/ghpvc/?username=ROSHINGUYEN&label=PROFILE%20VIEWS&color=7c3aed&style=flat-square)
 [![Followers](https://img.shields.io/github/followers/ROSHINGUYEN?style=flat-square&label=FOLLOWERS&color=5EEAD4)](https://github.com/ROSHINGUYEN?tab=followers)
 
-[About](#01--whoami) · [Stack](#02--tech-stack) · [Projects](#03--featured-projects) · [Roadmap](#04--roadmap) · [Activity](#05--github-activity)
+[About](#01--whoami) · [Stack](#02--tech-stack) · [Projects](#03--featured-projects) · [Roadmap](#04--roadmap-2027) · [Activity](#05--github-activity)
 
 </div>
 
@@ -20,26 +23,29 @@
 ## 01 / whoami
 
 ```console
-roshi@nightcity:~$ whoami
-  NAME       : Tịnh Đỗ / Roshi
-  LOCATION   : Long An, Vietnam
-  ROLE       : Developer | AI & Embedded Systems
-  FOCUS      : Local AI, Automation, Simulation, Game Modding
-  STATUS     : Building · Learning · Experimenting
+roshi@workspace:~$ whoami
+  Tịnh Đỗ · Roshi Nguyen
+  Location : Long An, Việt Nam
+  Focus    : AI systems / Game modding / Embedded
+  Work     : Developer · Personal R&D
 ```
 
 <img align="right" src="https://github.com/user-attachments/assets/f3563df6-be53-4aba-ba97-0066c985e09e" width="320" alt="TypingMaster — Developer at work" />
 
-Xin chào! Mình là **Roshi**, lập trình viên yêu thích AI, công nghệ nhúng và phát triển các công cụ phục vụ cộng đồng game. Mình thích biến ý tưởng thành sản phẩm chạy được, tối ưu hiệu năng và học hỏi qua thử nghiệm thực tế.
+Mình là **Tịnh Đỗ (Roshi)**, lập trình viên đến từ Việt Nam. Mình thích xây dựng phần mềm có thể sử dụng thực tế: từ AI agent, công cụ hỗ trợ game cho đến các hệ thống chạy trên thiết bị nhúng.
 
-> I build practical software at the intersection of AI, interactive media, simulation and embedded systems. I care about clean architecture, performance and making ideas work beyond the demo.
+Điều mình quan tâm không chỉ là viết code để hoàn thành một tính năng, mà còn là cách tối ưu nó, phát hiện lỗi và biến ý tưởng thành một sản phẩm có thể tiếp tục phát triển lâu dài.
 
-**What I work on / Công việc & định hướng**
+**Lĩnh vực mình đang theo đuổi**
 
-- **AI & Automation:** AI agents, local inference, computer vision, voice interaction and tooling.
-- **Game Development & Modding:** gameplay scripts, launchers, simulation, UI and performance.
-- **Embedded Systems:** ESP32, real-time telemetry and digital dashboards.
-- **Software Engineering:** desktop applications, web interfaces, API integration and developer tools.
+- **AI & VTuber:** SHIORI, hội thoại giọng nói, bộ nhớ và tự học.
+- **Game & Modding:** FiveM, Minecraft launcher, và nghiên cứu trong game mô phỏng.
+- **Embedded & IoT:** ESP32, telemetry và giao diện phần cứng.
+- **Software Development:** ứng dụng desktop, web, API và công cụ dành cho developer.
+
+<br clear="both"/>
+
+> I build software, experiment with AI and enjoy turning ideas into working systems.
 
 ## 02 / Tech Stack
 
@@ -135,7 +141,7 @@ Launcher cho cộng đồng Minecraft trên Windows và Android. Kho công khai 
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 [![Releases](https://img.shields.io/badge/Browse-Releases-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases)
 
-### Personal R&D / Dự án nghiên cứu cá nhân
+### Labs / Dự án nghiên cứu cá nhân
 
 | Project | Direction / Định hướng |
 | :-- | :-- |
@@ -146,9 +152,9 @@ Launcher cho cộng đồng Minecraft trên Windows và Android. Kho công khai 
 
 <sub>Personal R&D projects are works in progress; source links are provided only for public repositories.</sub>
 
-## 04 / Roadmap
+## 04 / Roadmap 2027
 
-> **2027 · Development quests** — Mục tiêu dự kiến, không phải cam kết phát hành.
+Những hướng mình sẽ tiếp tục phát triển. Mỗi mục ưu tiên một kết quả có thể kiểm thử thay vì chỉ thêm tính năng.
 
 | Mission | Next objective |
 | :-- | :-- |
@@ -183,7 +189,9 @@ Launcher cho cộng đồng Minecraft trên Windows và Android. Kho công khai 
 
 <div align="center">
 
-<img src="assets/debug-meme.gif" width="75%" alt="Developer terminal meme: works on my machine, build failed in CI" />
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/504a2680-59a6-420e-b297-5ae89d68e377" width="300" alt="Developer meme — when a pull request has conflicts" />
+
+<sub>Every pull request is an adventure.</sub>
 
 **Code · Anime · Games · Music**
 
@@ -202,6 +210,8 @@ Launcher cho cộng đồng Minecraft trên Windows và Android. Kho công khai 
 [![GitHub](https://img.shields.io/badge/ROSHINGUYEN-GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ROSHINGUYEN)
 [![Discord](https://img.shields.io/badge/Chat-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1247878077585948692)
 
-<img src="assets/footer.svg" width="100%" alt="ROSHI — End of transmission" />
+<sub>ROSHI / 2027 · Keep building.</sub>
+
+<sub>GIF sources: <a href="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub">Cool GIFs for GitHub</a> and the TypingMaster link selected for this profile.</sub>
 
 </div>
