@@ -13,7 +13,7 @@
 ![Profile views](https://komarev.com/ghpvc/?username=ROSHINGUYEN&label=PROFILE%20VIEWS&color=7c3aed&style=flat-square)
 [![Followers](https://img.shields.io/github/followers/ROSHINGUYEN?style=flat-square&label=FOLLOWERS&color=5EEAD4)](https://github.com/ROSHINGUYEN?tab=followers)
 
-[About](#01--whoami) · [Stack](#02--tech-stack) · [Projects](#03--featured-projects) · [Activity](#04--github-activity)
+[About](#01--whoami) · [Stack](#02--tech-stack) · [Projects](#03--featured-projects) · [Activity](#04--github-activity) · [Contributions](#05--contributions)
 
 </div>
 
@@ -98,13 +98,21 @@ Thử nghiệm Python trên Windows với beatmap, timing và log phiên chơi o
 
 <a href="https://github.com/ROSHINGUYEN"><img src="https://github-readme-stats-fast.vercel.app/api?username=ROSHINGUYEN&amp;show_icons=true&amp;include_all_commits=true&amp;show=prs_merged_percentage,reviews&amp;rank_icon=github&amp;theme=tokyonight&amp;custom_title=Roshi%27s%20GitHub%20Stats&amp;bg_color=0D1117&amp;title_color=F0A94B&amp;text_color=E6EDF3&amp;icon_color=F0A94B&amp;ring_color=F0A94B&amp;border_color=30363D&amp;card_width=440&amp;number_format=long" width="85%" alt="Roshi GitHub stats: public stars, commits, PRs, merge rate, reviews and issues" /></a>
 
+</div>
+
+## 05 / Contributions
+
+<div align="center">
+
+<a href="https://github.com/ROSHINGUYEN"><img src="https://github-readme-stats-fast.vercel.app/api/streak?username=ROSHINGUYEN&amp;theme=tokyonight&amp;bg_color=0D1117&amp;ring_color=F0A94B&amp;border_color=30363D&amp;timezone=Asia%2FHo_Chi_Minh" width="85%" alt="GitHub contributions, current streak and longest streak" /></a>
+
 <a href="https://github.com/ROSHINGUYEN?tab=repositories"><img src="https://github-readme-activity-graph.vercel.app/graph?username=ROSHINGUYEN&bg_color=0D1117&color=C4B5FD&line=9B5CFF&point=5EEAD4&area=true&hide_border=true&custom_title=ROSHI%20%2F%20Daily%20Commit%20Signal" width="100%" alt="GitHub contribution activity graph" /></a>
 
 [![Explore repositories](https://img.shields.io/badge/Explore-Public%20Repositories-9B5CFF?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22)](https://github.com/ROSHINGUYEN?tab=repositories)
 
 </div>
 
-## 05 / Connect
+## 06 / Connect
 
 <div align="center">
 
