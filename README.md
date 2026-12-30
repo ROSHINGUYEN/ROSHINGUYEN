@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/ROSHINGUYEN"><img src="https://share.creavite.co/6a1c20884e92eedc8479783f.gif" width="680" alt="Roshi Nguyen — developer profile" /></a>
+<a href="https://github.com/ROSHINGUYEN"><img src="https://share.creavite.co/6a1c20884e92eedc8479783f.gif" width="100%" alt="Roshi Nguyen — developer profile" /></a>
 
 <p><b>DEVELOPER · AI SYSTEMS · GAME MODDING · EMBEDDED</b></p>
 
@@ -17,42 +17,36 @@
 
 </div>
 
----
-
 ## 01 / GIỚI THIỆU
 
-```console
-roshi@workspace:~$ whoami
-  Tịnh Đỗ · Roshi Nguyen
-  Location : Long An, Việt Nam
-  Focus    : AI systems / Game modding / Embedded
-  Work     : Developer
-```
+<img src="assets/profile-focus.svg" width="100%" alt="Roshi developer workspace: AI and automation, game and modding, embedded and IoT" />
 
-<img align="right" src="https://github.com/user-attachments/assets/f3563df6-be53-4aba-ba97-0066c985e09e" width="320" alt="TypingMaster — Developer at work" />
+<table>
+<tr>
+<td width="61%" valign="middle">
 
-Mình là **Tịnh Đỗ (Roshi)**, lập trình viên đến từ Việt Nam. Mình thích xây dựng phần mềm có thể sử dụng thực tế: từ AI agent, công cụ hỗ trợ game cho đến các hệ thống chạy trên thiết bị nhúng.
+**Tịnh Đỗ (Roshi) · Developer · Long An, Việt Nam 🇻🇳**
 
-Điều mình quan tâm không chỉ là viết code để hoàn thành một tính năng, mà còn là cách tối ưu nó, phát hiện lỗi và biến ý tưởng thành một sản phẩm có thể tiếp tục phát triển lâu dài.
+Mình tập trung vào AI, tự động hóa, game modding và hệ thống nhúng. Mục tiêu là xây dựng công cụ có ứng dụng thực tế, dễ bảo trì và tối ưu hiệu năng.
 
-**Lĩnh vực mình đang theo đuổi**
+</td>
+<td width="39%" valign="middle" align="center">
 
-- **AI & Automation:** ứng dụng AI, tự động hóa và tích hợp API.
-- **Game & Modding:** phát triển script gameplay, công cụ và mô phỏng.
-- **Embedded & IoT:** ESP32, telemetry và giao diện phần cứng.
-- **Software Development:** ứng dụng desktop, web, API và công cụ dành cho developer.
+<img src="https://github.com/user-attachments/assets/f3563df6-be53-4aba-ba97-0066c985e09e" width="100%" alt="TypingMaster — Developer at work" />
 
-<br clear="both"/>
-
-> I build software, experiment with AI and enjoy turning ideas into working systems.
+</td>
+</tr>
+</table>
 
 ## 02 / CÔNG NGHỆ
 
+<img src="assets/tech-band.svg" width="100%" alt="Software languages and engineering tools" />
+
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="46" alt="Python" /> <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="46" alt="JavaScript" /> <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/29fd6286-4e7b-4d6c-818f-c4765d5e39a9" width="46" alt="HTML5" /> <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/67f477ed-6624-42da-99f0-1a7b1a16eecb" width="46" alt="CSS3" /> <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="46" alt="TypeScript" /> <img src="https://skillicons.dev/icons?i=cs&theme=dark" width="46" alt="C#" /> <img src="https://skillicons.dev/icons?i=java&theme=dark" width="46" alt="Java" /> <img src="https://skillicons.dev/icons?i=lua&theme=dark" width="46" alt="Lua" />
+<img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="62" alt="Python" /> <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="62" alt="JavaScript" /> <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/29fd6286-4e7b-4d6c-818f-c4765d5e39a9" width="62" alt="HTML5" /> <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/67f477ed-6624-42da-99f0-1a7b1a16eecb" width="62" alt="CSS3" /> <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="62" alt="TypeScript" /> <img src="https://skillicons.dev/icons?i=cs&theme=dark" width="62" alt="C#" /> <img src="https://skillicons.dev/icons?i=java&theme=dark" width="62" alt="Java" /> <img src="https://skillicons.dev/icons?i=lua&theme=dark" width="62" alt="Lua" />
 <br/>
-<img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="46" alt="Git" /> <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="46" alt="GitHub" /> <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="46" alt="Visual Studio Code" /> <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" width="46" alt="PyTorch" /> <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="46" alt="FastAPI" /> <img src="https://skillicons.dev/icons?i=opencv&theme=dark" width="46" alt="OpenCV" /> <img src="https://skillicons.dev/icons?i=arduino&theme=dark" width="46" alt="Arduino / ESP32" /> <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="46" alt="Docker" /> <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="46" alt="Linux" />
+<img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="62" alt="Git" /> <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="62" alt="GitHub" /> <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="62" alt="Visual Studio Code" /> <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" width="62" alt="PyTorch" /> <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="62" alt="FastAPI" /> <img src="https://skillicons.dev/icons?i=opencv&theme=dark" width="62" alt="OpenCV" /> <img src="https://skillicons.dev/icons?i=arduino&theme=dark" width="62" alt="Arduino / ESP32" /> <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="62" alt="Docker" /> <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="62" alt="Linux" />
 
 </div>
 
@@ -64,9 +58,9 @@ Mình là **Tịnh Đỗ (Roshi)**, lập trình viên đến từ Việt Nam. M
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/ROSHINGUYEN/ESP32-ETS2-HUD"><img src="https://raw.githubusercontent.com/ROSHINGUYEN/ESP32-ETS2-HUD/main/docs/images/mode3_cockpit_dashboard.png" width="100%" alt="ESP32 digital cockpit telemetry display" /></a>
+<a href="https://github.com/ROSHINGUYEN/ESP32-ETS2-HUD"><img src="assets/hud-project.svg" width="100%" alt="ESP32-ETS2-HUD — public repository" /></a>
 
-**[ESP32-ETS2-HUD](https://github.com/ROSHINGUYEN/ESP32-ETS2-HUD)**
+<a href="https://github.com/ROSHINGUYEN/ESP32-ETS2-HUD"><img src="https://raw.githubusercontent.com/ROSHINGUYEN/ESP32-ETS2-HUD/main/docs/images/mode3_cockpit_dashboard.png" width="100%" alt="ESP32 digital cockpit telemetry display" /></a>
 
 [![Stars](https://img.shields.io/github/stars/ROSHINGUYEN/ESP32-ETS2-HUD?style=flat-square&logo=github&label=Stars&color=F0A94B)](https://github.com/ROSHINGUYEN/ESP32-ETS2-HUD/stargazers)
 
@@ -77,9 +71,9 @@ Màn hình OLED trên ESP32-S3 hiển thị dữ liệu buồng lái ETS2/ATS th
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/ROSHINGUYEN/OSU"><img src="https://raw.githubusercontent.com/ROSHINGUYEN/OSU/main/assets/demo.gif" width="100%" alt="Shiori osu! offline experiment demo" /></a>
+<a href="https://github.com/ROSHINGUYEN/OSU"><img src="assets/osu-project.svg" width="100%" alt="Shiori osu! Player — public repository" /></a>
 
-**[Shiori osu! Player](https://github.com/ROSHINGUYEN/OSU)**
+<a href="https://github.com/ROSHINGUYEN/OSU"><img src="https://raw.githubusercontent.com/ROSHINGUYEN/OSU/main/assets/demo.gif" width="100%" alt="Shiori osu! offline experiment demo" /></a>
 
 [![Stars](https://img.shields.io/github/stars/ROSHINGUYEN/OSU?style=flat-square&logo=github&label=Stars&color=F0A94B)](https://github.com/ROSHINGUYEN/OSU/stargazers)
 
@@ -96,7 +90,7 @@ Thử nghiệm Python trên Windows với beatmap, timing và log phiên chơi o
 
 <div align="center">
 
-<a href="https://github.com/ROSHINGUYEN"><img src="https://github-readme-stats-fast.vercel.app/api?username=ROSHINGUYEN&amp;show_icons=true&amp;include_all_commits=true&amp;show=prs_merged_percentage,reviews&amp;rank_icon=github&amp;theme=tokyonight&amp;custom_title=Roshi%27s%20GitHub%20Stats&amp;bg_color=0D1117&amp;title_color=F0A94B&amp;text_color=E6EDF3&amp;icon_color=F0A94B&amp;ring_color=F0A94B&amp;border_color=30363D&amp;card_width=440&amp;number_format=long" width="85%" alt="Roshi GitHub stats: public stars, commits, PRs, merge rate, reviews and issues" /></a>
+<a href="https://github.com/ROSHINGUYEN"><img src="https://github-readme-stats-fast.vercel.app/api?username=ROSHINGUYEN&amp;show_icons=true&amp;include_all_commits=true&amp;show=prs_merged_percentage,reviews&amp;rank_icon=github&amp;theme=tokyonight&amp;custom_title=Roshi%27s%20GitHub%20Stats&amp;bg_color=291F3C&amp;title_color=FF9AB2&amp;text_color=E6EDF3&amp;icon_color=FF9AB2&amp;ring_color=FF9AB2&amp;border_color=8B5D82&amp;card_width=440&amp;number_format=long" width="85%" alt="Roshi GitHub stats: public stars, commits, PRs, merge rate, reviews and issues" /></a>
 
 </div>
 
@@ -104,9 +98,9 @@ Thử nghiệm Python trên Windows với beatmap, timing và log phiên chơi o
 
 <div align="center">
 
-<a href="https://github.com/ROSHINGUYEN"><img src="https://github-readme-stats-fast.vercel.app/api/streak?username=ROSHINGUYEN&amp;theme=tokyonight&amp;bg_color=0D1117&amp;ring_color=F0A94B&amp;border_color=30363D&amp;timezone=Asia%2FHo_Chi_Minh" width="85%" alt="GitHub contributions, current streak and longest streak" /></a>
+<a href="https://github.com/ROSHINGUYEN"><img src="https://github-readme-stats-fast.vercel.app/api/streak?username=ROSHINGUYEN&amp;theme=tokyonight&amp;bg_color=291F3C&amp;ring_color=FF9AB2&amp;border_color=8B5D82&amp;timezone=Asia%2FHo_Chi_Minh" width="85%" alt="GitHub contributions, current streak and longest streak" /></a>
 
-<a href="https://github.com/ROSHINGUYEN?tab=repositories"><img src="https://github-readme-activity-graph.vercel.app/graph?username=ROSHINGUYEN&bg_color=0D1117&color=C4B5FD&line=9B5CFF&point=5EEAD4&area=true&hide_border=true&custom_title=ROSHI%20%2F%20Daily%20Commit%20Signal" width="100%" alt="GitHub contribution activity graph" /></a>
+<a href="https://github.com/ROSHINGUYEN?tab=repositories"><img src="https://github-readme-activity-graph.vercel.app/graph?username=ROSHINGUYEN&bg_color=221C3B&color=F6DBEE&line=EF85AB&point=61E2CF&area=true&hide_border=false&border_color=8B5D82&custom_title=ROSHI%20%2F%20Daily%20Commit%20Signal" width="100%" alt="GitHub contribution activity graph" /></a>
 
 [![Explore repositories](https://img.shields.io/badge/Explore-Public%20Repositories-9B5CFF?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22)](https://github.com/ROSHINGUYEN?tab=repositories)
 

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 38" role="img" aria-label="Software and engineering tools">
+<defs><linearGradient id="g"><stop stop-color="#B34368"/><stop offset=".5" stop-color="#7149B9"/><stop offset="1" stop-color="#238F95"/></linearGradient></defs>
+<rect x="0" y="0" width="1000" height="38" rx="8" fill="url(#g)"/>
+<text x="24" y="25" font-family="monospace" font-size="14" font-weight="bold" fill="#FFFFFF" letter-spacing="2">SOFTWARE / LANGUAGES / ENGINEERING TOOLS</text>
+<path d="M915 12h62M931 20h46M947 28h30" fill="none" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="2"/>
+</svg>
