@@ -1,9 +1,8 @@
 <div align="center">
 
-<h1>ROSHI / TỊNH ĐỖ</h1>
-<p><b>DEVELOPER · AI SYSTEMS · GAME MODDING · EMBEDDED</b></p>
+<a href="https://github.com/ROSHINGUYEN"><img src="https://share.creavite.co/6a1c20884e92eedc8479783f.gif" width="680" alt="Roshi Nguyen — developer profile" /></a>
 
-<a href="https://github.com/ROSHINGUYEN"><img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b" width="700" alt="Cyberpunk night city — animated scene" /></a>
+<p><b>DEVELOPER · AI SYSTEMS · GAME MODDING · EMBEDDED</b></p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-ROSHINGUYEN-111827?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22)](https://github.com/ROSHINGUYEN)
 [![Discord](https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=161B22)](https://discord.com/users/1247878077585948692)
@@ -105,22 +104,7 @@ Thử nghiệm Python trên Windows với beatmap, timing và log phiên chơi o
 
 </div>
 
-## 05 / After Hours
-
-<div align="center">
-
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/504a2680-59a6-420e-b297-5ae89d68e377" width="300" alt="Developer meme — when a pull request has conflicts" />
-
-<sub>Every pull request is an adventure.</sub>
-
-**Code · Anime · Games · Music**
-
-[![Lo-fi](https://img.shields.io/badge/Lo--fi-Coding%20Session-1DB954?style=for-the-badge&logo=spotify&logoColor=white&labelColor=161B22)](https://open.spotify.com/playlist/37i9dQZF1DXdLEN7aqioXM)
-[![Deep Focus](https://img.shields.io/badge/Deep%20Focus-Study%20Mode-1DB954?style=for-the-badge&logo=spotify&logoColor=white&labelColor=161B22)](https://open.spotify.com/playlist/37i9dQZF1DWZeKCadgRdKQ)
-
-</div>
-
-## 06 / Connect
+## 05 / Connect
 
 <div align="center">
 
@@ -132,6 +116,6 @@ Thử nghiệm Python trên Windows với beatmap, timing và log phiên chơi o
 
 <sub>ROSHI / 2027 · Keep building.</sub>
 
-<!-- Visual source: https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub; TypingMaster selected by the profile owner. -->
+<a href="https://github.com/ROSHINGUYEN"><img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b" width="700" alt="Cyberpunk night city — animated scene" /></a>
 
 </div>
